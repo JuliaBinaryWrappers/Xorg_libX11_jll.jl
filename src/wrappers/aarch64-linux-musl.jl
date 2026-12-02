@@ -21,4 +21,6 @@ function __init__()
     )
 
     JLLWrappers.@generate_init_footer()
+    ENV["XLOCALEDIR"] = get(ENV, "XLOCALEDIR", joinpath(artifact_dir, "share", "X11", "locale"))
+
 end  # __init__()

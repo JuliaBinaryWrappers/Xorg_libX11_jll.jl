@@ -6,7 +6,7 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "c2db5fddcb0fef60d8b6de1c7c261465f5d0b73379b5655c4560fdcff2e51800"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.aarch64-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.aarch64-linux-gnu.tar.gz"
 [[Xorg_libX11]]
 arch = "aarch64"
 git-tree-sha1 = "19b57539bfc120b652165ab95523a2619708fe8e"
@@ -15,7 +15,7 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "bb82ed6ca3f61a9cd113920703e668162a4899ef773da2512282881691c80ec8"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.aarch64-linux-musl.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.aarch64-linux-musl.tar.gz"
 [[Xorg_libX11]]
 arch = "aarch64"
 git-tree-sha1 = "6fa6a538f5c1747f5fc3e7d96fc9887b61808de6"
@@ -23,7 +23,7 @@ os = "freebsd"
 
     [[Xorg_libX11.download]]
     sha256 = "614627c089e18e635001070a8fceddc3dc2a05c660375175d3894d3efcee04ab"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.aarch64-unknown-freebsd.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.aarch64-unknown-freebsd.tar.gz"
 [[Xorg_libX11]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -33,7 +33,7 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "1f524414c580ba61fa50d9f8cfc8aec0a69792bce008d7a4e9629507ba8ccb3f"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.armv6l-linux-gnueabihf.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.armv6l-linux-gnueabihf.tar.gz"
 [[Xorg_libX11]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -43,7 +43,7 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "dee143e1e72cdd840b981e885c07bc0680ff99577d0e56580b8a425b0bad225c"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.armv6l-linux-musleabihf.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.armv6l-linux-musleabihf.tar.gz"
 [[Xorg_libX11]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -53,7 +53,7 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "283ac46ac29057522b3b117a2b2caefb999ed07b4d19cd5246dc2849a303c2df"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.armv7l-linux-gnueabihf.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.armv7l-linux-gnueabihf.tar.gz"
 [[Xorg_libX11]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -63,7 +63,7 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "5c044293fe12d1d54dc9178acdaa7f3a14e412a9ce93d00c208968807d874223"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.armv7l-linux-musleabihf.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.armv7l-linux-musleabihf.tar.gz"
 [[Xorg_libX11]]
 arch = "i686"
 git-tree-sha1 = "5f077a97992507985226349151756f9a05e7d0d1"
@@ -72,7 +72,7 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "b619f94a249e893a47a6c58ab98445ec517e4bcdc3474005219ad7280bbbab49"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.i686-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.i686-linux-gnu.tar.gz"
 [[Xorg_libX11]]
 arch = "i686"
 git-tree-sha1 = "d1ad2b09ea22af19492dae3a2ca4c0f8b575014d"
@@ -81,7 +81,7 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "3ec6ddf191b8ad020ab320fec70daf74a1e98440ccd6fe08170dd47c0c4984be"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.i686-linux-musl.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.i686-linux-musl.tar.gz"
 [[Xorg_libX11]]
 arch = "powerpc64le"
 git-tree-sha1 = "cadb542bee7db49578683906f3ebe83d4b6fe721"
@@ -90,7 +90,7 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "46fe0aae46a389cfe9dc455b12f612a01351c313a686981996461c12dd47229b"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.powerpc64le-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.powerpc64le-linux-gnu.tar.gz"
 [[Xorg_libX11]]
 arch = "riscv64"
 git-tree-sha1 = "2b1d73e6eae22468c7aaee7ed3900b69619dbfc7"
@@ -99,7 +99,7 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "a5a86c9372990208e698299d546466de4e6f23df8894dec77a2ed987ef3f6ab5"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.riscv64-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.riscv64-linux-gnu.tar.gz"
 [[Xorg_libX11]]
 arch = "x86_64"
 git-tree-sha1 = "269cadc104d79f215f1bff08e48cae148b200f2d"
@@ -108,7 +108,7 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "0264a98e78d297a74c420f180d963d5425062e450574f70b70e30629d272567a"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.x86_64-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.x86_64-linux-gnu.tar.gz"
 [[Xorg_libX11]]
 arch = "x86_64"
 git-tree-sha1 = "0e10081ea7181c5350b9af9caf3bbfd3afd32d2b"
@@ -117,12 +117,12 @@ os = "linux"
 
     [[Xorg_libX11.download]]
     sha256 = "310289111a88151a37c275b9dc7649c00ab289c463bc01610a8907e1aa90a90b"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.x86_64-linux-musl.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.x86_64-linux-musl.tar.gz"
 [[Xorg_libX11]]
 arch = "x86_64"
-git-tree-sha1 = "ea01e11e444801cf6b78b1afac3ea6c4d40c1f95"
+git-tree-sha1 = "20a3d675115a2f0bb22f4e44a20c57b5910ae638"
 os = "freebsd"
 
     [[Xorg_libX11.download]]
-    sha256 = "6c166d96477e98225653ea3407e823ca7e3b3f4cca82618f6de7f7e6ad3701ab"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+0/Xorg_libX11.v1.8.14.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "7333fc8c0ca16289f76cd25ab1fc81c93c63063d2856d979da316962287e420e"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libX11_jll.jl/releases/download/Xorg_libX11-v1.8.14+1/Xorg_libX11.v1.8.14.x86_64-unknown-freebsd.tar.gz"
